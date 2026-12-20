@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Body Chart - JavaScript demo</title>
+<meta name="description" content="Live demo of Interactive Body Chart: a clickable human anatomy chart built with pure Vanilla JavaScript. Male and female front views, tooltips and links.">
+<link rel="stylesheet" href="body-chart/assets/css/body-chart.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <p class="eyebrow">Vanilla JavaScript demo</p>
+  <h1>Interactive Body Chart</h1>
+  <p class="lead">A clickable human anatomy chart for any website. Hover or tap a body part to see its name, then click it to open a link. No libraries, no build step.</p>
+  <nav class="links" aria-label="Product links">
+    <a class="btn btn-primary" href="https://www.humananatomyillustrations.com/">Get Interactive Body Chart</a>
+    <a class="btn" href="https://www.humananatomyillustrations.com/docs/javascript.html">JavaScript docs</a>
+    <a class="btn" href="https://wordpress.org/plugins/interactive-body-chart-anatomy/">WordPress plugin</a>
+  </nav>
+</header>
+
+<main>
+  <section class="charts" aria-label="Chart demos">
+    <div class="card">
+      <h2>Male and female front</h2>
+      <p class="card-note">Use the switcher to change the layer. Edit <code>config.js</code> to change tooltips, links and colors.</p>
+      <div id="body-chart"></div>
+    </div>
+    <div class="side">
+      <div class="card">
+        <h2>Female front only</h2>
+        <p class="card-note">A second, independent chart on the same page.</p>
+        <div id="female-chart"></div>
+      </div>
+      <div class="card log-card">
+        <h2>Click log</h2>
+        <p class="card-note">Listens to the <code>ibca:click</code> event.</p>
+        <ol id="click-log" class="click-log" aria-live="polite">
+          <li class="empty">Click a body part to see the event here.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="info">
+    <h2>Add it to your page</h2>
+    <pre><code>&lt;link rel="stylesheet" href="body-chart/assets/css/body-chart.css"&gt;
+&lt;div id="body-chart"&gt;&lt;/div&gt;
+&lt;script src="body-chart/assets/js/body-chart-artwork.js"&gt;&lt;/script&gt;
+&lt;script src="body-chart/assets/js/body-chart.js"&gt;&lt;/script&gt;
+&lt;script src="config.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  IBCA.create('#body-chart', window.BODY_CHART_CONFIG);
+&lt;/script&gt;</code></pre>
+    <p>The files in <code>body-chart/</code> are the front-end files of the free <a href="https://wordpress.org/plugins/interactive-body-chart-anatomy/">Interactive Body Chart plugin on WordPress.org</a> (GPLv2 or later), used here without WordPress.</p>
+  </section>
+
+  <section class="info">
+    <h2>Free vs Pro</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Feature</th><th>Free</th><th>Pro</th></tr></thead>
+        <tbody>
+          <tr><td>Layers</td><td>2 layers: Male Front, Female Front</td><td>8 layers: Male Front/Back, Female Front/Back, Internal Organs, Muscular Front/Back, Skeleton</td></tr>
+          <tr><td>Tooltips</td><td>One-line plain text</td><td>Rich HTML tooltips</td></tr>
+          <tr><td>Links</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Popups (modal windows)</td><td>No</td><td>Yes</td></tr>
+          <tr><td>Clickable pins</td><td>No</td><td>Yes</td></tr>
+          <tr><td>Regions</td><td>No</td><td>Yes</td></tr>
+          <tr><td>Zoom and pan</td><td>No</td><td>Yes</td></tr>
+          <tr><td>Several charts on one page</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Price</td><td>Free</td><td>One-time $69 Regular / $199 Commercial</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><a href="https://www.humananatomyillustrations.com/#compare">See the full comparison</a></p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p>Interactive Body Chart by <a href="https://www.humananatomyillustrations.com/">Human Anatomy Illustrations</a>. Code licensed under GPLv2 or later.</p>
+</footer>
+
+<script src="body-chart/assets/js/body-chart-artwork.js"></script>
+<script src="body-chart/assets/js/body-chart.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

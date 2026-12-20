@@ -1,0 +1,14 @@
+Interactive Body Chart demo
+
+The files in body-chart/assets are the unchanged front-end files of the free
+Interactive Body Chart WordPress plugin 3.3.7 from WordPress.org:
+https://downloads.wordpress.org/plugin/interactive-body-chart-anatomy.zip
+
+  assets/js/body-chart.js          = assets/js/viewer.js
+  assets/js/body-chart-artwork.js  = assets/js/artwork.js
+  assets/css/body-chart.css        = assets/css/viewer.css
+  assets/artwork/                  = assets/artwork/
+
+They are licensed under GPLv2 or later (see ../LICENSE).
+body-chart/source-artwork/ holds the source of the generated artwork file,
+as shipped in the plugin source folder.
