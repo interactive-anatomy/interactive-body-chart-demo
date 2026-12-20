@@ -2,7 +2,9 @@
 
 A live, editable demo of [Interactive Body Chart](https://www.humananatomyillustrations.com/): a clickable human anatomy chart built with pure Vanilla JavaScript. No libraries, no build step.
 
-**Live demo:** https://interactive-anatomy.github.io/interactive-body-chart-demo/ (GitHub Pages)
+**Live demo (GitHub Pages):** [https://interactive-anatomy.github.io/interactive-body-chart-demo/](https://interactive-anatomy.github.io/interactive-body-chart-demo/)
+
+**Live example on CodePen:** [https://codepen.io/interactive-anatomy/pen/ZYKdMmL](https://codepen.io/interactive-anatomy/pen/ZYKdMmL)
 
 - Product site and free download: https://www.humananatomyillustrations.com/
 - WordPress plugin (free, WordPress.org): https://wordpress.org/plugins/interactive-body-chart-anatomy/
