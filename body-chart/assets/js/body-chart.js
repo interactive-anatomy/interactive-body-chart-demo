@@ -48,7 +48,7 @@
 
 	var I18N = {
 		views: 'Chart views',
-		credit: 'Body chart by Human Anatomy Illustrations'
+		credit: 'Body chart by Interactive Anatomy Apps'
 	};
 
 	/* ------------------------------------------------------------ helpers */
